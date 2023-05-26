@@ -1,3 +1,3 @@
 Welcome to the fastsim wiki!
 
-# [Rationale](put link here)
+# [Rationale](https://github.com/NREL/fastsim/wiki/Rationale)
